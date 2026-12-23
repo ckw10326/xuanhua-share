@@ -28,6 +28,7 @@
 ├── tools/                     # 工具
 │   ├── badminton-index.html
 │   ├── badminton-flashcards/  # 羽球技術練習卡（2026-12-23 自獨立專案併入）
+│   ├── badminton-reaction-trainer/  # 羽球六點位反應訓練器（2026-12-23 自獨立專案併入）
 │   └── color-lab.html
 ├── travel/                    # 旅遊
 │   ├── index.html

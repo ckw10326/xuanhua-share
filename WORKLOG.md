@@ -13,6 +13,7 @@
 
 | 日期 | 改動 | 路徑 | PR |
 |---|---|---|---|
+| 2026-12-23 | 將羽球六點位反應訓練器自獨立專案 badminton-reaction-trainer 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-reaction-trainer/、index.html、README.md | 直接提交 |
 | 2026-12-23 | 將羽球技術練習卡自獨立專案 badminton-flashcards 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-flashcards/、index.html、README.md | 直接提交 |
 | 2026-12-23 | 新增「色研室」色彩學入門分頁：色相、明度、彩度、色相環、水彩調整與四種可點選試色練習 | tools/color-lab.html | 直接提交 |
 | 2026-12-23 | 更新「色研室」12 色水彩顏料盤（10 支 Cotman 色號＋天空藍及紫色）、優化配方搜尋；色碼為可調整的近似值 | tools/color-lab.html | 直接提交 |
