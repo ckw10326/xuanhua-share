@@ -26,7 +26,9 @@
 │   ├── vis_5347_valuation.html
 │   └── who_is_on_the_other_side_1.html
 ├── tools/                     # 工具
-│   └── badminton-index.html
+│   ├── badminton-index.html
+│   ├── badminton-flashcards/  # 羽球技術練習卡（2026-12-23 自獨立專案併入）
+│   └── color-lab.html
 ├── travel/                    # 旅遊
 │   ├── index.html
 │   └── airfare_promo_20261029.html
