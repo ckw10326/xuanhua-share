@@ -1,6 +1,6 @@
 # xuanhua-share
 
-「烜華的知識分享」公開知識分享網站，GitHub Pages 靜態發布。分類：投資（`articles/`）、工具（`tools/`）、旅遊（`travel/`）、心理（`psychology/`）、工程（`engineering/`），另有電影紀錄子專案（`movies/`）。
+「烜華的知識分享」公開知識分享網站，GitHub Pages 靜態發布。分類：投資（`articles/`）、工具（`tools/`）、旅遊（`travel/`）、心理（`psychology/`）、工程（`engineering/`），另有已停用的電影紀錄舊副本（`movies/`，正式來源為 Movie-log 倉庫）。
 
 ## 一、開工必做指令
 
@@ -22,7 +22,7 @@
 | 任務 | 先讀 |
 |---|---|
 | 新增／修改頁面 | `README.md` 的「新增頁面規則」 |
-| 電影紀錄 | `movies/AGENTS.md`，並照它做（發布交 Github大師，除非使用者另有指示） |
+| 電影紀錄 | 不在本倉庫處理：`movies/` 已停用（2026-12-23），改到 Movie-log 倉庫（https://github.com/ckw10326/Movie-log），先讀該倉庫 `AGENTS.md` 與 `README.md` |
 | 每次改動 | 在 `WORKLOG.md` 最上方新增一筆（私人頁只寫「新增頁面（隱藏）」或「更新頁面（隱藏）」） |
 
 ## 四、使用者背景與回答習慣

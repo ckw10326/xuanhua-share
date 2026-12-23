@@ -1,5 +1,9 @@
 # 工作紀錄（WORKLOG）
 
+## 2026-12-23
+
+- `movies/` 電影紀錄停用：獨有內容已完整搬移至 Movie-log（commit `4f66f6b`），本資料夾改為歷史舊副本並加停用說明；根目錄 AGENTS.md 任務路由同步指向 Movie-log。
+
 本專案是對外公開的知識分享網站「烜華的知識分享」：https://ckw10326.github.io/xuanhua-share/
 維護者：Github大師（Grok Bot）。每次改動在最上方新增一筆。日期皆為台北時間（Asia/Taipei）。
 

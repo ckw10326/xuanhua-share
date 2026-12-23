@@ -1,5 +1,8 @@
 # 電影紀錄（movies）
 
+> **⚠️ 已停用（2026-12-23）**：本資料夾是舊副本，不再更新。電影紀錄的唯一正式來源已改為 [Movie-log](https://github.com/ckw10326/Movie-log)（網頁：<https://ckw10326.github.io/Movie-log/>）。本資料夾的獨有內容已於 2026-12-23 完整搬移進 Movie-log（commit `4f66f6b`）。**請勿在此新增或修改電影資料**；以下內容僅供歷史查考。
+
+
 這是小華看過、想看、以及查過評價的電影資料。
 
 資料放在公開倉庫 [ckw10326/xuanhua-share](https://github.com/ckw10326/xuanhua-share) 的 `movies/` 資料夾。心得也是公開的。
