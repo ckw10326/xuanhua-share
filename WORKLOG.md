@@ -13,6 +13,7 @@
 
 | 日期 | 改動 | 路徑 | PR |
 |---|---|---|---|
+| 2026-12-23 | 電影子專案剩餘檔案與 push 測試檔移入封存資料夾，待確認後刪除 | archive/2026-12-23/ | 直接提交 |
 | 2026-12-23 | 私人頁改為首頁最下方低調連結呈現；發布權限改為使用者指示的 AI 皆可進行；移除電影紀錄子專案（電影改由 Movie-log 專案管理） | index.html、AGENTS.md、README.md、WORKLOG.md、movies/（移除） | 直接提交 |
 | 2026-12-23 | 將羽球六點位反應訓練器自獨立專案 badminton-reaction-trainer 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-reaction-trainer/、index.html、README.md | 直接提交 |
 | 2026-12-23 | 將羽球技術練習卡自獨立專案 badminton-flashcards 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-flashcards/、index.html、README.md | 直接提交 |
