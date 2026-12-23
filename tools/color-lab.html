@@ -6,7 +6,7 @@
 <style>
 :root{--ink:#24362e;--muted:#606d65;--line:#dedfd4;--paper:#f7f6f0;--card:#fffefa;--green:#315d48;--light:#e8ede2}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.6}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #699d84;outline-offset:3px}
-header{background:#204537;color:#fff;padding:26px max(20px,calc((100% - 1160px)/2));border-bottom:5px solid #a6b69d}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d6e4cd;font-weight:700}h1{font-size:clamp(28px,5vw,45px);line-height:1.15;margin:9px 0;font-weight:770;letter-spacing:.02em}header p{color:#e2eae1;margin:4px 0;max-width:700px}main{max-width:1200px;margin:auto;padding:22px 20px 60px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px #273c2d08;margin-bottom:18px}.step{font-size:12px;font-weight:800;color:var(--green);letter-spacing:.1em}h2{font-size:21px;margin:3px 0 12px}h3{font-size:15px;margin:14px 0 6px}.small{font-size:13px;color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.target{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;margin-bottom:15px}input[type=color]{padding:0;border:1px solid #b1b7a9;cursor:pointer;border-radius:12px;height:44px;width:48px;background:none;overflow:hidden}.target input[type=color]{width:110px;height:92px}input[type=color]::-webkit-color-swatch-wrapper{padding:0}input[type=color]::-webkit-color-swatch{border:0;border-radius:10px}input[type=text],input[type=number],select{padding:9px 11px;background:white;color:var(--ink);border:1px solid #b7c1b1;border-radius:9px;min-width:0;max-width:100%}#hex{width:116px;text-transform:uppercase;font-family:monospace;font-weight:700}.primary,.secondary,.chip{border-radius:10px;padding:10px 14px;border:1px solid var(--green);font-weight:700;background:var(--green);color:#fff}.secondary,.chip{background:#fff;color:var(--green);border-color:#c5cfc1}.chip{padding:7px 11px}.chip[aria-pressed=true]{background:var(--green);color:#fff}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(39px,1fr));gap:7px}.swatch{aspect-ratio:1.05;border-radius:7px;border:1px solid #0002;position:relative}.swatch.chosen{outline:3px solid var(--green);outline-offset:2px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:5px;overflow:hidden;border-radius:15px;border:1px solid var(--line)}.paint{height:142px;background:#eee;position:relative}.paint span{position:absolute;bottom:8px;left:8px;border-radius:8px;background:#fffdf7e8;color:#24362e;font-size:12px;padding:5px 8px;font-weight:700}.resultmeta{margin:13px 0}.ratioBar{display:flex;height:23px;border-radius:8px;overflow:hidden;border:1px solid #0002;background:#f3f0e9;margin:12px 0}.recipe{display:grid;gap:7px}.ingredient{display:grid;grid-template-columns:20px minmax(0,1fr) auto auto;gap:9px;align-items:center;font-size:14px;padding:8px;border-bottom:1px solid #e9e9df}.dot{width:18px;height:18px;border-radius:5px;border:1px solid #0003}.num{font-variant-numeric:tabular-nums;font-weight:700}.ratioCtl{display:grid;grid-template-columns:48px minmax(0,1fr) 75px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #eeeee7}.pname{font-size:13px;font-weight:700}.slider{width:100%;accent-color:var(--green);margin:0}.pct{text-align:right;font-variant-numeric:tabular-nums;font-size:13px}.callout{padding:12px 14px;background:#eef2e9;border:1px solid #d8e2d1;border-radius:11px;font-size:13px;margin-top:12px}.manual{display:grid;grid-template-columns:1fr 120px;gap:15px;align-items:center}.manualpatch{height:120px;border:1px solid #0002;border-radius:12px}.manualpatch+div{font-size:12px}.toolbar{justify-content:space-between;margin:8px 0}.saved{display:grid;gap:8px}.saveitem{display:flex;gap:8px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px}.saveitem .dot{width:30px;height:30px}.saveitem button{margin-left:auto}footer{padding:10px 4px;color:var(--muted);font-size:13px}.imagepick{display:block;width:100%;max-height:300px;object-fit:contain;cursor:crosshair;background:#e9e9df;border-radius:12px;margin-top:8px}.imagepick[hidden]{display:none}.status{font-size:13px;color:#315d48;min-height:20px}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.unit{display:flex;gap:6px;align-items:center}.unit input{width:85px}.tag{display:inline-block;padding:3px 8px;font-size:12px;background:#f0e8d6;color:#65552a;border-radius:6px}.empty{color:var(--muted);font-size:13px}
+header{background:#204537;color:#fff;padding:26px max(20px,calc((100% - 1160px)/2));border-bottom:5px solid #a6b69d}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d6e4cd;font-weight:700}h1{font-size:clamp(28px,5vw,45px);line-height:1.15;margin:9px 0;font-weight:770;letter-spacing:.02em}header p{color:#e2eae1;margin:4px 0;max-width:700px}main{max-width:1200px;margin:auto;padding:22px 20px 60px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px #273c2d08;margin-bottom:18px}.step{font-size:12px;font-weight:800;color:var(--green);letter-spacing:.1em}h2{font-size:21px;margin:3px 0 12px}h3{font-size:15px;margin:14px 0 6px}.small{font-size:13px;color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.target{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;margin-bottom:15px}input[type=color]{padding:0;border:1px solid #b1b7a9;cursor:pointer;border-radius:12px;height:44px;width:48px;background:none;overflow:hidden}.target input[type=color]{width:110px;height:92px}input[type=color]::-webkit-color-swatch-wrapper{padding:0}input[type=color]::-webkit-color-swatch{border:0;border-radius:10px}input[type=text],input[type=number],select{padding:9px 11px;background:white;color:var(--ink);border:1px solid #b7c1b1;border-radius:9px;min-width:0;max-width:100%}#hex{width:116px;text-transform:uppercase;font-family:monospace;font-weight:700}.primary,.secondary,.chip{border-radius:10px;padding:10px 14px;border:1px solid var(--green);font-weight:700;background:var(--green);color:#fff}.secondary,.chip{background:#fff;color:var(--green);border-color:#c5cfc1}.chip{padding:7px 11px}.chip[aria-pressed=true]{background:var(--green);color:#fff}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(39px,1fr));gap:7px}.swatch{aspect-ratio:1.05;border-radius:7px;border:1px solid #0002;position:relative}.swatch.chosen{outline:3px solid var(--green);outline-offset:2px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:5px;overflow:hidden;border-radius:15px;border:1px solid var(--line)}.paint{height:142px;background:#eee;position:relative}.paint span{position:absolute;bottom:8px;left:8px;border-radius:8px;background:#fffdf7e8;color:#24362e;font-size:12px;padding:5px 8px;font-weight:700}.resultmeta{margin:13px 0}.ratioBar{display:flex;height:23px;border-radius:8px;overflow:hidden;border:1px solid #0002;background:#f3f0e9;margin:12px 0}.recipe{display:grid;gap:7px}.ingredient{display:grid;grid-template-columns:20px minmax(0,1fr) auto auto;gap:9px;align-items:center;font-size:14px;padding:8px;border-bottom:1px solid #e9e9df}.dot{width:18px;height:18px;border-radius:5px;border:1px solid #0003}.num{font-variant-numeric:tabular-nums;font-weight:700}.ratioCtl{display:grid;grid-template-columns:48px minmax(0,1fr) 75px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #eeeee7}.pname{font-size:13px;font-weight:700}.slider{width:100%;accent-color:var(--green);margin:0}#manualMix .ratioCtl{grid-template-columns:minmax(78px,118px) minmax(0,1fr) 47px;gap:8px}.pct{text-align:right;font-variant-numeric:tabular-nums;font-size:13px}.callout{padding:12px 14px;background:#eef2e9;border:1px solid #d8e2d1;border-radius:11px;font-size:13px;margin-top:12px}.manual{display:grid;grid-template-columns:1fr 120px;gap:15px;align-items:center}.manualpatch{height:120px;border:1px solid #0002;border-radius:12px}.manualpatch+div{font-size:12px}.toolbar{justify-content:space-between;margin:8px 0}.saved{display:grid;gap:8px}.saveitem{display:flex;gap:8px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px}.saveitem .dot{width:30px;height:30px}.saveitem button{margin-left:auto}footer{padding:10px 4px;color:var(--muted);font-size:13px}.imagepick{display:block;width:100%;max-height:300px;object-fit:contain;cursor:crosshair;background:#e9e9df;border-radius:12px;margin-top:8px}.imagepick[hidden]{display:none}.status{font-size:13px;color:#315d48;min-height:20px}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.unit{display:flex;gap:6px;align-items:center}.unit input{width:85px}.tag{display:inline-block;padding:3px 8px;font-size:12px;background:#f0e8d6;color:#65552a;border-radius:6px}.empty{color:var(--muted);font-size:13px}
 @media(max-width:820px){.layout{grid-template-columns:1fr}.layout>div{display:contents}.layout>div:first-child>.panel:first-child{order:1}.layout>div:first-child>.panel:nth-child(2){order:3}.layout>div:nth-child(2)>.panel:first-child{order:2}.layout>div:nth-child(2)>.panel:nth-child(2){order:4}.layout>div:nth-child(2)>.panel:nth-child(3){order:5}.swatches{max-height:230px;overflow:auto;padding:5px}.panel{min-width:0}.panel{padding:17px}main{padding:16px 12px 40px}.paint{height:118px}header{padding:23px 18px}.swatches{grid-template-columns:repeat(auto-fill,minmax(38px,1fr))}}
 </style></head>
 <body><header><div class="eyebrow"><a href="../" style="color:#d6e4cd;text-decoration:none">烜華的知識分享</a> / COLOR LAB</div><h1>色研室</h1><p>找出想畫的顏色、倒推顏料比例，再用手上的顏料試色與修正。</p></header>
@@ -14,8 +14,8 @@ header{background:#204537;color:#fff;padding:26px max(20px,calc((100% - 1160px)/
 <section class="panel"><div class="step">01 / 目標色</div><h2>你想調出什麼顏色？</h2>
 <div class="target"><input type="color" id="targetPicker" value="#829d7c" aria-label="選擇目標顏色"><div><label for="hex" class="small">HEX 色碼（螢幕色）</label><div class="row"><input id="hex" type="text" value="#829D7C" maxlength="7" aria-label="目標 HEX 色碼"><button id="hexApply" class="secondary">套用</button></div><div id="hexError" class="status" aria-live="polite"></div></div></div>
 <div class="row toolbar"><strong>快速色卡</strong><span class="small">點色票即反查配方</span></div><div class="chips" id="filters" aria-label="色系篩選"></div><div id="swatches" class="swatches"></div><hr><label for="samplePhoto"><strong>從照片取色</strong></label><p class="small">上傳照片後，點一下圖中的位置取得目標色。照片僅在你的瀏覽器處理，不會上傳。</p><input type="file" id="samplePhoto" accept="image/*"><canvas id="sampleCanvas" aria-label="點擊照片選取顏色" class="imagepick" hidden></canvas><div id="photoStatus" class="status" aria-live="polite"></div></section>
-<section class="panel"><div class="step">02 / 顏料盤</div><h2>用你手上的顏料</h2><div class="row"><label for="medium" class="small">顏料模式</label><select id="medium"><option value="water">透明水彩（紙白＋稀釋）</option><option value="opaque">不透明顏料（壓克力／廣告顏料）</option></select><button id="resetPalette" class="secondary">重設顏料</button></div>
-<p class="small">勾選擁有的顏料；點色塊可以調成你實際試色的近似色。預設為示例色，不代表特定品牌。</p><div id="palette"></div><p id="paletteStatus" class="status" aria-live="polite"></p></section>
+<section class="panel"><div class="step">02 / 顏料盤</div><h2>用你手上的顏料</h2><div class="row"><label for="medium" class="small">顏料模式</label><select id="medium"><option value="water">透明水彩（紙白＋稀釋）</option><option value="opaque">不透明混色模擬（不額外加白）</option></select><button id="resetPalette" class="secondary">重設顏料</button></div>
+<p class="small"><strong>個人水彩盤｜12 色</strong>：Winsor &amp; Newton Cotman 學生級 10 支，加天空藍（水藍）與紫色。後兩支色號及品牌未確認。所有 HEX 色碼為螢幕近似，不是廠商實測值；可依乾燥後的試色修改。<a href="https://eu.winsornewton.com/pages/cotman-watercolour" target="_blank" rel="noopener noreferrer">Cotman 官方顏料資料</a></p><div id="palette"></div><p id="paletteStatus" class="status" aria-live="polite"></p></section>
 </div><div>
 <section class="panel"><div class="step">03 / 推薦配方</div><h2>目標與混色比對</h2><div class="compare"><div id="targetPatch" class="paint"><span id="targetLabel">目標色</span></div><div id="matchPatch" class="paint"><span id="matchLabel">模擬色</span></div></div><div id="matchInfo" class="resultmeta small" aria-live="polite"></div>
 <div class="row"><label class="unit" for="quantity"><span>總量</span><input type="number" id="quantity" min="0.1" max="10000" step="0.1" value="10"></label><select id="unit" aria-label="用量單位"><option value="g">克 (g)</option><option value="drop">份（可當滴數）</option></select></div>
@@ -30,13 +30,81 @@ header{background:#204537;color:#fff;padding:26px max(20px,calc((100% - 1160px)/
 'use strict';
 const $=id=>document.getElementById(id);
 const defaults=[
- {name:'洋紅',hex:'#bb2774',enabled:true},{name:'檸檬黃',hex:'#f4d51e',enabled:true},
- {name:'群青',hex:'#3559a6',enabled:true},{name:'朱紅',hex:'#db4835',enabled:true},
- {name:'青藍',hex:'#168eaa',enabled:true},{name:'黑',hex:'#282723',enabled:true},
- {name:'白',hex:'#f5f2e9',enabled:true}
+  {
+    "name": "109 鎘黃",
+    "hex": "#ffbf32",
+    "english": "Cadmium Yellow Hue",
+    "enabled": true
+  },
+  {
+    "name": "090 鎘橘",
+    "hex": "#ed831f",
+    "english": "Cadmium Orange Hue",
+    "enabled": true
+  },
+  {
+    "name": "098 鎘紅",
+    "hex": "#bd302b",
+    "english": "Cadmium Red / Deep Hue（依管身版本）",
+    "enabled": true
+  },
+  {
+    "name": "003 茜草紅",
+    "hex": "#941f47",
+    "english": "Alizarin Crimson Hue",
+    "enabled": true
+  },
+  {
+    "name": "362 土紅",
+    "hex": "#a65037",
+    "english": "Light Red",
+    "enabled": true
+  },
+  {
+    "name": "599 樹綠",
+    "hex": "#557f32",
+    "english": "Sap Green",
+    "enabled": true
+  },
+  {
+    "name": "312 深胡克綠",
+    "hex": "#235e3a",
+    "english": "Hooker's Green Dark",
+    "enabled": true
+  },
+  {
+    "name": "660 群青",
+    "hex": "#3456a6",
+    "english": "Ultramarine",
+    "enabled": true
+  },
+  {
+    "name": "322 靛藍",
+    "hex": "#263b55",
+    "english": "Indigo",
+    "enabled": true
+  },
+  {
+    "name": "609 深咖啡",
+    "hex": "#5b4032",
+    "english": "Sepia",
+    "enabled": true
+  },
+  {
+    "name": "天空藍（水藍）",
+    "hex": "#74b9e2",
+    "english": "色號未確認",
+    "enabled": true
+  },
+  {
+    "name": "紫色",
+    "hex": "#75429b",
+    "english": "色號未確認",
+    "enabled": true
+  }
 ];
-const KEY='my-notes-color-lab-v1';const PREF='my-notes-color-lab-palette-v1';
-let palette=defaults.map(p=>({...p})),target='#829D7C',medium='water',manual=Array(7).fill(0),manualWater=20,best=null,filter='全部',cache=null;
+const KEY='my-notes-color-lab-v1';const PREF='my-notes-color-lab-palette-v2';
+let palette=defaults.map(p=>({...p})),target='#829D7C',medium='water',manual=Array(defaults.length).fill(0),manualWater=20,best=null,filter='全部',cache=null;
 try{const pref=JSON.parse(localStorage.getItem(PREF)||'null');if(pref&&Array.isArray(pref.palette)&&pref.palette.length===defaults.length){palette=defaults.map((p,i)=>({...p,hex:/^#[0-9a-f]{6}$/i.test(pref.palette[i]?.hex)?pref.palette[i].hex:p.hex,enabled:typeof pref.palette[i]?.enabled==='boolean'?pref.palette[i].enabled:p.enabled}));if(pref.medium==='opaque')medium='opaque';}}catch{};function savePrefs(){try{localStorage.setItem(PREF,JSON.stringify({palette,medium}))}catch{}}
 let favorites=[];try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(v))favorites=v.filter(f=>f&&/^#[0-9a-f]{6}$/i.test(f.target)&&/^#[0-9a-f]{6}$/i.test(f.hex)&&Array.isArray(f.pigments)&&f.pigments.every(p=>p&&typeof p.name==='string'&&/^#[0-9a-f]{6}$/i.test(p.hex)&&Number.isFinite(p.ratio)));}catch{}
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
@@ -46,32 +114,50 @@ const gam=x=>x<=.0031308?12.92*x:1.055*x**(1/2.4)-.055;
 const rgbToHex=rgb=>'#'+rgb.map(x=>Math.round(clamp(x)*255).toString(16).padStart(2,'0')).join('').toUpperCase();
 const normalize=a=>{const sum=a.reduce((x,y)=>x+y,0);return sum?a.map(x=>x/sum):a.map(()=>0)};
 const hsl=(h,s,l)=>{s/=100;l/=100;const a=s*Math.min(l,1-l);return rgbToHex([0,8,4].map(n=>{const k=(n+h/30)%12;return l-a*Math.max(-1,Math.min(k-3,9-k,1));}));};
-const ks=hex=>hexToRgb(hex).map(s=>{const r=clamp(lin(s),.006,.995);return ((1-r)**2)/(2*r)});
+const ks=hex=>hexToRgb(hex).map(s=>{const r=clamp(lin(s),.0001,1);return ((1-r)**2)/(2*r)});
 const toLab=rgb=>{const [r,g,b]=rgb.map(lin),l=Math.cbrt(.4122214708*r+.5363325363*g+.0514459929*b),m=Math.cbrt(.2119034982*r+.6806995451*g+.1073969566*b),s=Math.cbrt(.0883024619*r+.2817188376*g+.6299787005*b);return [.2104542553*l+.793617785*m-.0040720468*s,1.9779984951*l-2.428592205*m+.4505937099*s,.0259040371*l+.7827717662*m-.808675766*s]};
 const dist=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]));
 const mixKs=(weights,reflectances,dilution)=>{let k=[0,0,0];weights.forEach((w,i)=>{if(w)for(let c=0;c<3;c++)k[c]+=w*reflectances[i][c]});return k.map(v=>{v*=1-dilution;const r=1/(1+v+Math.sqrt(v*v+2*v));return gam(r)});};
-function activeIndices(){return palette.map((p,i)=>p.enabled&&(medium==='opaque'||i!==6)?i:-1).filter(i=>i>=0)}
-// Enumerate up to three pigments in 5% pigment fractions; watercolor also samples paper-lightening levels.
+function activeIndices(){return palette.map((p,i)=>p.enabled?i:-1).filter(i=>i>=0)}
+// Cache compact typed arrays, keeping the 12-color palette responsive on mobile.
+// Singles and pairs use 5% steps; triples search 10% first, then refine the winning mix.
+function mixColorFromK(k,water){return k.map(v=>{v*=1-water;return gam(1/(1+v+Math.sqrt(v*v+2*v)))})}
+function weightedK(refs,i,j,k,a,b,c){const out=[0,0,0];for(let ch=0;ch<3;ch++)out[ch]=(i===255?0:refs[i][ch]*a/20)+(j===255?0:refs[j][ch]*b/20)+(k===255?0:refs[k][ch]*c/20);return out}
 function candidates(){
- if(cache)return cache;let ids=activeIndices(),reflectances=palette.map(p=>ks(p.hex)),out=[];
- function add(parts){const weights=Array(palette.length).fill(0);parts.forEach(([i,n])=>weights[i]=n/20);
-  const levels=medium==='water'?[0,.1,.2,.3,.4,.5,.6,.7,.8,.9,.95]:[0];
-  for(const water of levels){const rgb=mixKs(weights,reflectances,water);out.push({weights,water,hex:rgbToHex(rgb),lab:toLab(rgb),n:parts.length});}
- }
- for(let a=0;a<ids.length;a++){add([[ids[a],20]]);
-  for(let b=a+1;b<ids.length;b++){for(let x=1;x<20;x++)add([[ids[a],x],[ids[b],20-x]]);
-   for(let c=b+1;c<ids.length;c++)for(let x=1;x<19;x++)for(let y=1;y<20-x;y++)add([[ids[a],x],[ids[b],y],[ids[c],20-x-y]]);
+ if(cache)return cache;
+ const ids=activeIndices(),refs=palette.map(p=>ks(p.hex)),levels=medium==='water'?[0,10,20,30,40,50,60,70,80,90,95]:[0];
+ const n=ids.length,pairs=n*(n-1)/2,triples=n*(n-1)*(n-2)/6,capacity=(n+pairs*19+triples*36)*levels.length+(medium==='water'&&n?1:0);
+ const records=new Uint8Array(capacity*7),labs=new Float32Array(capacity*3);
+ let count=0;
+ function record(i,j,k,a,b,c,w,lab){const p=count*7,q=count*3;records.set([i,j,k,a,b,c,w],p);labs.set(lab,q);count++;}
+ function add(i,j,k,a,b,c){const mix=weightedK(refs,i,j,k,a,b,c);for(const w of levels)record(i,j,k,a,b,c,w,toLab(mixColorFromK(mix,w/100)))}
+ for(let a=0;a<n;a++){add(ids[a],255,255,20,0,0);
+  for(let b=a+1;b<n;b++){for(let x=1;x<20;x++)add(ids[a],ids[b],255,x,20-x,0);
+   for(let c=b+1;c<n;c++)for(let x=2;x<=16;x+=2)for(let y=2;y<20-x;y+=2)add(ids[a],ids[b],ids[c],x,y,20-x-y);
   }
  }
- if(medium==='water'&&ids.length)out.push({weights:Array(palette.length).fill(0),water:1,hex:'#FFFFFF',lab:toLab([1,1,1]),n:0});
- cache=out;return out;
+ if(medium==='water'&&n)record(255,255,255,0,0,0,100,toLab([1,1,1]));
+ cache={records,labs,count,refs};return cache;
 }
-function findBest(){const t=toLab(hexToRgb(target));let result=null,score=Infinity;for(const c of candidates()){const d=dist(t,c.lab),cost=d+(c.n>1?(c.n-1)*.002:0);if(cost<score){result={...c,delta:d};score=cost;}}return result}
+function findBest(){
+ const t=toLab(hexToRgb(target)),{records,labs,count,refs}=candidates();
+ if(!count)return null;
+ let bestIndex=-1,score=Infinity,delta=Infinity;
+ for(let i=0;i<count;i++){const p=i*7,q=i*3,n=records[p]===255?0:records[p+1]===255?1:records[p+2]===255?2:3;const d=Math.hypot(t[0]-labs[q],t[1]-labs[q+1],t[2]-labs[q+2]),cost=d+Math.max(0,n-1)*.002;if(cost<score){score=cost;bestIndex=i;delta=d}}
+ const p=bestIndex*7;let [i,j,k,a,b,c,w]=records.slice(p,p+7);
+ // Fine search with the winning pigment combination, including intermediate levels of simulated dilution.
+ const ii=i,jj=j,kk=k,n=i===255?0:j===255?1:k===255?2:3;let winning=[a,b,c,w];
+ function refine(x,y,z){const mix=weightedK(refs,ii,jj,kk,x,y,z);const levels=medium==='water'?Array.from({length:20},(_,v)=>v*5):[0];for(const water of levels){const d=dist(t,toLab(mixColorFromK(mix,water/100))),cost=d+Math.max(0,n-1)*.002;if(cost<score){score=cost;delta=d;winning=[x,y,z,water]}}}
+ if(n===1)refine(20,0,0);else if(n===2)for(let x=1;x<20;x++)refine(x,20-x,0);else if(n===3)for(let x=1;x<19;x++)for(let y=1;y<20-x;y++)refine(x,y,20-x-y);
+ [a,b,c,w]=winning;const weights=Array(palette.length).fill(0);if(i!==255)weights[i]=a/20;if(j!==255)weights[j]=b/20;if(k!==255)weights[k]=c/20;
+ const rgb=n?mixColorFromK(weightedK(refs,i,j,k,a,b,c),w/100):[1,1,1];
+ return {weights,water:w/100,hex:rgbToHex(rgb),lab:toLab(rgb),n,delta};
+}
 const families=[['紅／粉',[0,15,345,330]],['橙／黃',[30,45,60]],['綠',[80,105,130,155]],['青／藍',[175,195,215,235]],['紫',[255,275,300]],['中性色',[]]];
 const cards=families.flatMap(([name,hs])=>name==='中性色'?[...Array(12)].map((_,i)=>({name,hex:hsl(35,i%2?12:0,6+i*8)})):hs.flatMap(h=>[[75,32],[70,48],[65,65],[48,78],[25,87],[28,45],[38,57]].map(([s,l])=>({name,hex:hsl(h,s,l)}))));
 function renderCards(){const f=$('filters');f.replaceChildren();for(const name of ['全部',...families.map(x=>x[0])]){const b=document.createElement('button');b.className='chip';b.textContent=name;b.setAttribute('aria-pressed',String(filter===name));b.onclick=()=>{filter=name;renderCards()};f.append(b)}const sw=$('swatches');sw.replaceChildren();for(const c of cards.filter(c=>filter==='全部'||filter===c.name)){const b=document.createElement('button');b.className='swatch'+(c.hex===target?' chosen':'');b.style.background=c.hex;b.title=c.hex;b.setAttribute('aria-label',c.name+' '+c.hex);b.onclick=()=>setTarget(c.hex);sw.append(b)}}
 function setTarget(h){target=h.toUpperCase();$('targetPicker').value=target;$('hex').value=target;$('hexError').textContent='';renderCards();refreshRecipe()}
-function renderPalette(){const root=$('palette');root.replaceChildren();palette.forEach((p,i)=>{if(medium==='water'&&i===6)return;const row=document.createElement('div');row.className='ratioCtl';const input=document.createElement('input');input.type='color';input.value=p.hex;input.setAttribute('aria-label',p.name+'顏料顏色');input.onchange=()=>{p.hex=input.value;savePrefs();cache=null;refreshRecipe();renderManual()};const label=document.createElement('label');const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.checked=p.enabled;checkbox.onchange=()=>{p.enabled=checkbox.checked;savePrefs();cache=null;if(!p.enabled)manual[i]=0;$('paletteStatus').textContent=activeIndices().length+' 種可用顏料';refreshRecipe();renderManual()};label.append(checkbox, ' '+p.name);label.className='pname';const code=document.createElement('span');code.className='pct';code.textContent=p.hex.toUpperCase();input.addEventListener('change',()=>code.textContent=p.hex.toUpperCase());row.append(input,label,code);root.append(row)});$('paletteStatus').textContent=activeIndices().length+' 種可用顏料';}
+function renderPalette(){const root=$('palette');root.replaceChildren();palette.forEach((p,i)=>{const row=document.createElement('div');row.className='ratioCtl';const input=document.createElement('input');input.type='color';input.value=p.hex;input.setAttribute('aria-label',p.name+'顏料顏色');input.onchange=()=>{p.hex=input.value;savePrefs();cache=null;refreshRecipe();renderManual()};const label=document.createElement('label');const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.checked=p.enabled;checkbox.onchange=()=>{p.enabled=checkbox.checked;savePrefs();cache=null;if(!p.enabled)manual[i]=0;$('paletteStatus').textContent=activeIndices().length+' 種可用顏料';refreshRecipe();renderManual()};label.append(checkbox, ' '+p.name);label.className='pname';label.title=p.english||p.name;const code=document.createElement('span');code.className='pct';code.textContent=p.hex.toUpperCase();input.addEventListener('change',()=>code.textContent=p.hex.toUpperCase());row.append(input,label,code);root.append(row)});$('paletteStatus').textContent=activeIndices().length+' 種可用顏料';}
 function showPatch(el,hex){el.style.background=hex}
 function formatAmount(v){return Number(v.toFixed(2)).toString()}
 function recipeText(source){if(!source)return '';const items=source.pigments||palette.map((p,i)=>({...p,ratio:source.weights[i]})).filter(p=>p.ratio>0);return '目標 '+(source.target||target)+'｜模擬 '+source.hex+'\n'+(items.length?items.map(p=>p.name+' ('+p.hex.toUpperCase()+') '+Math.round(p.ratio*100)+'%').join(' / '):'紙白，不需顏料')+'\n'+((source.medium||medium)==='water'?'紙白／稀釋模擬 '+Math.round(source.water*100)+'%（非實際加水比例）\n':'')+'數位估算，請實際試色。'}
@@ -93,14 +179,14 @@ async function copyText(s){try{await navigator.clipboard.writeText(s);$('resultS
 $('targetPicker').oninput=e=>setTarget(e.target.value);
 $('hexApply').onclick=()=>{let s=$('hex').value.trim();if(!s.startsWith('#'))s='#'+s;if(!/^#[0-9a-f]{6}$/i.test(s)){$('hexError').textContent='請輸入 6 位十六進位色碼，例如 #829D7C。';return}setTarget(s)};
 $('hex').onkeydown=e=>{if(e.key==='Enter')$('hexApply').click()};
-$('medium').onchange=e=>{medium=e.target.value;savePrefs();cache=null;manual[6]=0;renderPalette();refreshRecipe();renderManual()};
+$('medium').onchange=e=>{medium=e.target.value;savePrefs();cache=null;renderPalette();refreshRecipe();renderManual()};
 $('resetPalette').onclick=()=>{palette=defaults.map(p=>({...p}));savePrefs();cache=null;renderPalette();refreshRecipe();renderManual()};
 $('quantity').oninput=refreshRecipe;$('unit').onchange=refreshRecipe;
 $('useRecipe').onclick=()=>{if(!best)return;manual=best.weights.map(w=>Math.round(w*100));manualWater=Math.round(best.water*100);renderManual();$('resultStatus').textContent='已將推薦比例套用到下方滑桿。'};
 $('favorite').onclick=()=>save(best);$('copyRecipe').onclick=()=>copyText(recipeText(best));
 $('saveManual').onclick=()=>{const m=manualSource();if(m.has)save(m)};
 $('manualWater').oninput=e=>{manualWater=Number(e.target.value);updateManual()};
-$('resetManual').onclick=()=>{manual=Array(7).fill(0);manualWater=20;renderManual()};
+$('resetManual').onclick=()=>{manual=Array(defaults.length).fill(0);manualWater=20;renderManual()};
 $('exportSaved').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(favorites,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='color-lab-recipes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 let photoGeneration=0;
 $('samplePhoto').onchange=e=>{const file=e.target.files?.[0],version=++photoGeneration,canvas=$('sampleCanvas');canvas.hidden=true;$('photoStatus').textContent='';if(!file)return;if(file.size>20*1024*1024){$('photoStatus').textContent='請選擇 20 MB 以下的圖片。';return}const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>{URL.revokeObjectURL(url);if(version!==photoGeneration)return;const scale=Math.min(1,1200/Math.max(img.naturalWidth,img.naturalHeight));canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));canvas.style.aspectRatio=canvas.width+' / '+canvas.height;canvas.style.width='auto';canvas.style.maxWidth='100%';canvas.style.height='auto';canvas.style.maxHeight='300px';const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);canvas.hidden=false;$('photoStatus').textContent='點擊圖片任一位置，取得附近 5×5 像素平均色。';};img.onerror=()=>{URL.revokeObjectURL(url);if(version===photoGeneration)$('photoStatus').textContent='無法讀取此格式，請試 JPG 或 PNG。';};img.src=url;};
