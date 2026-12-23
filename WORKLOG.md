@@ -1,7 +1,7 @@
 # 工作紀錄（WORKLOG）
 
 本專案是對外公開的知識分享網站「烜華的知識分享」：https://ckw10326.github.io/xuanhua-share/
-維護者：Github大師（Grok Bot）。每次改動在最上方新增一筆。日期皆為台北時間（Asia/Taipei）。
+維護與發布不綁特定 AI，使用者指示的 AI 皆可進行。每次改動在最上方新增一筆。日期皆為台北時間（Asia/Taipei）。
 
 ## 規則
 
@@ -13,6 +13,7 @@
 
 | 日期 | 改動 | 路徑 | PR |
 |---|---|---|---|
+| 2026-12-23 | 私人頁改為首頁最下方低調連結呈現；發布權限改為使用者指示的 AI 皆可進行；移除電影紀錄子專案（電影改由 Movie-log 專案管理） | index.html、AGENTS.md、README.md、WORKLOG.md、movies/（移除） | 直接提交 |
 | 2026-12-23 | 將羽球六點位反應訓練器自獨立專案 badminton-reaction-trainer 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-reaction-trainer/、index.html、README.md | 直接提交 |
 | 2026-12-23 | 將羽球技術練習卡自獨立專案 badminton-flashcards 併入工具分類，並在首頁工具區新增卡片；舊專案改標題為不再使用並轉址到新位置 | tools/badminton-flashcards/、index.html、README.md | 直接提交 |
 | 2026-12-23 | 新增「色研室」色彩學入門分頁：色相、明度、彩度、色相環、水彩調整與四種可點選試色練習 | tools/color-lab.html | 直接提交 |
