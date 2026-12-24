@@ -1,6 +1,6 @@
 # xuanhua-share
 
-「烜華的知識分享」公開知識分享網站，GitHub Pages 靜態發布。分類：投資（`articles/`）、工具（`tools/`）、旅遊（`travel/`）、心理（`psychology/`）、工程（`engineering/`）。
+「烜華的知識分享」公開知識分享網站，GitHub Pages 靜態發布。分類：投資（`articles/`）、工具（`tools/`）、旅遊（`travel/`）、心理（`psychology/`）、工程（`engineering/`）、藝術（`art/`）。
 
 ## 一、開工必做指令
 

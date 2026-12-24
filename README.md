@@ -1,6 +1,6 @@
 # 烜華的知識分享
 
-這是對外公開的知識分享網站，收錄投資、工具、旅遊、心理、工程等文章，供大家閱讀。倉庫名稱為 `xuanhua-share`，公開（Public）。
+這是對外公開的知識分享網站，收錄投資、工具、旅遊、心理、工程、藝術等文章，供大家閱讀。倉庫名稱為 `xuanhua-share`，公開（Public）。
 
 ## 網址
 
@@ -14,6 +14,7 @@
 - 旅遊（`travel/`）
 - 心理（`psychology/`）
 - 工程（`engineering/`）
+- 藝術（`art/`）
 
 ## 資料夾結構
 
@@ -38,8 +39,10 @@
 │   ├── attachment_dismissive.html
 │   ├── attachment_secure.html
 │   └── chat_boundaries.html
-└── engineering/               # 工程
-    └── power-plant-grounding/
+├── engineering/               # 工程
+│   └── power-plant-grounding/
+└── art/                       # 藝術
+    └── watercolor-landscape-cards.html  # 水彩風景速寫筆記
 ```
 
 ## 新增頁面規則
